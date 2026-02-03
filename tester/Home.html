@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kings Seventh-day Adventist Church | Home</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+      :root {
+          --wjc-blue: #004a99;
+          --wjc-gold: #c5a059;
+          --dark-overlay: rgba(0, 0, 0, 0.75);
+      }
+
+      body {
+          font-family: 'Segoe UI', Arial, sans-serif;
+          background-color: white;
+          color: #333;
+          margin: 0;
+      }
+
+      /* 1. TOP UTILITY BAR */
+      .top-utility {
+          background-color: var(--wjc-blue);
+          color: white;
+          font-size: 0.85rem;
+          padding: 8px 0;
+      }
+      .top-utility a { color: white; text-decoration: none; margin-left: 15px; }
+
+      /* 2. BRAND HEADER */
+      .brand-header { padding: 25px 0; border-bottom: 4px solid var(--wjc-gold); }
+      .church-title { font-weight: 800; color: var(--wjc-blue); letter-spacing: -1px; text-transform: uppercase; }
+
+      /* 3. NAVIGATION */
+      .navbar { background: white !important; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+      .nav-link {
+          text-transform: uppercase;
+          font-weight: 700;
+          font-size: 0.9rem;
+          color: #444 !important;
+          padding: 15px 20px !important;
+      }
+      .nav-link:hover { color: var(--wjc-blue) !important; }
+
+      /* 4. CAROUSEL & WRAP STYLING (The West Jamaica Look) */
+      .carousel-image-wrapper {
+          position: relative;
+          height: 600px; /* Taller hero section */
+          overflow: hidden;
+      }
+      .carousel-image-wrapper img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+      }
+
+      /* The Text Wrap Box */
+      .c-carousel__item-text__wrap {
+          position: absolute;
+          bottom: 10%;
+          left: 0;
+          width: 100%;
+          z-index: 10;
+      }
+      .c-carousel__item-text {
+          background-color: var(--dark-overlay);
+          color: white;
+          padding: 40px;
+          max-width: 550px;
+          border-left: 6px solid var(--wjc-gold);
+      }
+      .u-font--primary--xl {
+          font-size: 2.2rem;
+          font-weight: 800;
+          margin-bottom: 15px;
+          text-transform: uppercase;
+          line-height: 1.1;
+      }
+      .c-carousel__item-dek p {
+          font-size: 1.1rem;
+          margin-bottom: 25px;
+          opacity: 0.9;
+      }
+
+      /* BUTTONS */
+      .o-button-small {
+          background-color: var(--wjc-gold);
+          color: white;
+          text-decoration: none;
+          padding: 12px 25px;
+          font-weight: bold;
+          text-transform: uppercase;
+          display: inline-block;
+          transition: 0.3s;
+          border: none;
+      }
+      .o-button-small:hover {
+          background-color: white;
+          color: var(--wjc-blue);
+      }
+
+      /* 5. CONTENT GRID */
+      .section-title {
+          border-left: 5px solid var(--wjc-gold);
+          padding-left: 15px;
+          color: var(--wjc-blue);
+          margin-bottom: 30px;
+          font-weight: bold;
+      }
+      .card { border: none; border-bottom: 3px solid var(--wjc-blue); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+  </style>
+</head>
+<body>
+
+<div class="top-utility d-none d-md-block">
+  <div class="container d-flex justify-content-between">
+    <div><i class="fas fa-calendar-alt me-2"></i> Sabbath School: 9:15 AM | Divine Service: 11:00 AM</div>
+    <div>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="Giving.html" class="fw-bold text-warning">Online Giving</a>
+      <a href="Contact%20Us.html">Contact Us</a>
+    </div>
+  </div>
+</div>
+<header class="brand-header bg-white py-3">
+  <div class="container">
+    <div class="d-flex align-items-center">
+
+      <div class="flex-shrink-0">
+        <img src="sign.jpg" width="120" height="120" class="rounded shadow-sm" alt="Church Logo">
+      </div>
+
+      <div class="flex-grow-1 ms-4">
+        <h1 class="church-title mb-0" style="font-size: 2.75rem; font-weight: bold;">
+          Kings Seventh-day Adventist Church
+        </h1>
+        <p class="text-uppercase small tracking-widest text-muted mb-0" style="margin-left: 300px;">
+          Reverence my Sanctuary
+        </p>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="About%20us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="Service.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="Ministries.html">Ministries</a></li>
+        <li class="nav-item"><a class="nav-link" href="Events.html">Calender of events</a></li>
+        <li class="nav-item"><a class="nav-link" href="Resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="Media.html">Media</a></li>
+        <li class="nav-item"><a class="nav-link" href="News.html">News</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="carousel-image-wrapper">
+        <img src="IMG_3173.JPG" alt="Worship">
+        <div class="c-carousel__item-text__wrap">
+          <div class="container">
+            <div class="c-carousel__item-text">
+              <h2 class="u-font--primary--xl">Helping to spread the Gospel</h2>
+              <div class="c-carousel__item-dek">
+                <p>Join our Online Worship Experience every Sabbath School.</p>
+              </div>
+              <a href="https://give.westjamaica.org" class="o-button-small">Please click here</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="carousel-image-wrapper">
+        <img src="IMG_3001.JPG" alt="Community">
+        <div class="c-carousel__item-text__wrap">
+          <div class="container">
+            <div class="c-carousel__item-text">
+              <h2 class="u-font--primary--xl">Believe and Faith</h2>
+              <div class="c-carousel__item-dek">
+                <p>Building a stronger community through prayer and fellowship.</p>
+              </div>
+              <a href="#" class="o-button-small">Click to Get Started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="carousel-image-wrapper">
+        <img src="https://images.pexels.com/photos/9034673/pexels-photo-9034673.jpeg" alt="Youth">
+        <div class="c-carousel__item-text__wrap">
+          <div class="container">
+            <div class="c-carousel__item-text">
+              <h2 class="u-font--primary--xl">Empowering Our Youth</h2>
+              <div class="c-carousel__item-dek">
+                <p>Check out the latest from our youths and adventure .</p>
+              </div>
+              <a href="#" class="o-button-small">Please Check Here</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row">
+    <div class="col-lg-8">
+      <h3 class="section-title">Latest News & Announcements</h3>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <img src="Kids%20in%20Praise%20AY%20Programme%20Dec%206,%202025.jpg" class="card-img-top">
+            <div class="card-body">
+              <span class="text-muted small">Jan 25, 2026</span>
+              <h5 class="fw-bold mt-2">Kids Praise and Worship</h5>
+              <p class="small">Kids Worshiping God in their own way with fun.</p>
+              <a href="#" class="text-decoration-none fw-bold text-primary small">Read More &raquo;</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <img src="_2ndVideo%20(Presentation).jpg" class="card-img-top">
+            <div class="card-body">
+              <span class="text-muted small">Jan 20, 2026</span>
+              <h5 class="fw-bold mt-2">Evangelistic Campaign</h5>
+              <p class="small">Bringing the unsaved to Christ.</p>
+              <a href="#" class="text-decoration-none fw-bold text-primary small">Read More &raquo;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <h3 class="section-title">Quick Links</h3>
+      <div class="list-group list-group-flush shadow-sm">
+        <a href="https://www.youtube.com/@kingsseventh-dayadventistc2742/streams" class="list-group-item py-3 fw-bold text-primary"><i class="fas fa-video me-2"></i> Watch Live Broadcast</a>
+        <a href="Giving.html" class="list-group-item py-3 fw-bold"><i class="fas fa-file-signature me-2"></i> Donations</a>
+        <a href="#" class="list-group-item py-3 fw-bold"><i class="fas fa-pray me-2"></i> Devotionals</a>
+        <a href="Events.html" class="list-group-item py-3 fw-bold"><i class="fas fa-calendar-alt me-2"></i> UpComing Events</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row">
+    <div class="col-lg-8">
+      <h3 class="section-title">Meet the our Pastor & First Elder</h3>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <img src="IMG_3180.JPG" class="card-img-top">
+            <div class="card-body">
+              <span class="text-muted small">Since August 2023</span>
+              <h5 class="fw-bold mt-2">Pastor Kevin Danvers</h5>
+              <p class="small">Pastor Kevin Danvers has been the pastor since 2024.</p>
+              <a href="#" class="text-decoration-none fw-bold text-primary small">Read More &raquo;</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <img src="IMG_3180.JPG" class="card-img-top">
+            <div class="card-body">
+              <span class="text-muted small">Since Jan 2026</span>
+              <h5 class="fw-bold mt-2">Elder Mark Hamilton</h5>
+              <p class="small">Our first Elder has been an elder since 2022 and has...</p>
+              <a href="#" class="text-decoration-none fw-bold text-primary small">Read More &raquo;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <h3 class="section-title">Quick Links</h3>
+      <div class="list-group list-group-flush shadow-sm">
+        <a href="Elders.html" class="list-group-item py-3 fw-bold"><i class="fas fa-male me-2"></i> More Elders</a>
+        <a href="#" class="list-group-item py-3 fw-bold"><i class="fas fa-file-signature me-2"></i> Calender of Events</a>
+        <a href="#" class="list-group-item py-3 fw-bold"><i class="fas fa-pray me-2"></i> Submit Prayer Request</a>
+        <a href="#" class="list-group-item py-3 fw-bold"><i class="fas fa-book-open me-2"></i> Sabbath School lesson</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-5 bg-dark text-white">
+  <div class="container text-center">
+
+    <div class="mb-4 shadow-lg" style="width: 100%; overflow: hidden; border-radius: 12px; border: 1px solid #444;">
+      <iframe
+              width="100%"
+              height="250"
+              frameborder="0"
+              style="border:0; filter: grayscale(100%) invert(90%) opacity(0.8);"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3778.675681723528!2d-81.3813!3d19.2891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDE3JzIwLjgiTiA4McKwMjInNTIuNyJX!5e0!3m2!1sen!2sky!4v1700000000000!5m2!1sen!2sky&q=23+Mango+Turn+Walkers+Road+George+Town+Grand+Cayman"
+              allowfullscreen>
+      </iframe>
+    </div>
+
+    <p class="mb-0 fw-bold">Kings Seventh-day Adventist Church</p>
+    <p class="small text-white-50">
+      23 Mango Turn Walkers Road (Behind Cayman Academy)<br>
+      George Town, Grand Cayman.<br>
+      ©Copy wright 2026 Communication Team
+    </p>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
